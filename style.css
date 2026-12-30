@@ -1,0 +1,162 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+header {
+    background: #25150f;
+    color: white;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h2 {
+    color: #ffb347;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+nav a:hover {
+    color: #ffb347;
+}
+
+.hero {
+    height: 75vh;
+    background:
+    linear-gradient(#0007, #0007),
+    url("https://images.unsplash.com/photo-1547592180-85f173990554?w=1500");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+.hero h1 {
+    font-size: 50px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 19px;
+    margin-bottom: 30px;
+}
+
+.btn {
+    background: #ff9f43;
+    color: #25150f;
+    padding: 14px 28px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.menu {
+    text-align: center;
+    padding: 65px 7%;
+}
+
+.menu h2 {
+    font-size: 32px;
+    color: #25150f;
+}
+
+.menu > p {
+    margin-top: 12px;
+}
+
+.food-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.food-card {
+    width: 250px;
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px #0002;
+    transition: .3s;
+}
+
+.food-card:hover {
+    transform: translateY(-8px);
+}
+
+.food-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.food-card h3 {
+    margin: 15px;
+}
+
+.food-card p {
+    margin-bottom: 12px;
+}
+
+.food-card h4 {
+    color: #e67e22;
+    margin-bottom: 20px;
+    font-size: 20px;
+}
+
+.offers {
+    background: #ff9f43;
+    text-align: center;
+    padding: 55px 15px;
+    line-height: 2;
+}
+
+.about {
+    background: #fff4e8;
+    text-align: center;
+    padding: 60px 15%;
+    line-height: 2;
+}
+
+.contact {
+    text-align: center;
+    padding: 50px;
+    line-height: 2;
+}
+
+footer {
+    background: #25150f;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+@media (max-width: 650px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 6px;
+        display: inline-block;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+}
